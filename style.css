@@ -1,0 +1,194 @@
+/* --- Reset e Configurações Globais --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    padding: 20px;
+}
+
+/* --- Cabeçalho e Navegação --- */
+.portal-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.portal-header h1 {
+    color: #004a99;
+    font-weight: 700;
+}
+
+.portal-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* Permite que os botões quebrem a linha em telas pequenas */
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.nav-button {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #0056b3;
+    background-color: #fff;
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #f0f8ff;
+    transform: translateY(-2px);
+}
+
+/* Estilo do botão ATIVO */
+.nav-button.active {
+    background-color: #007BFF;
+    color: white;
+}
+
+/* --- Lógica de Mostrar/Esconder Ferramentas --- */
+.tool-content {
+    display: none;
+    /* ESCONDIDO POR PADRÃO */
+    animation: fadeIn 0.5s ease;
+}
+
+.tool-content.active {
+    display: block;
+    /* MOSTRAR APENAS O ATIVO */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Estilo Padrão do Container da Ferramenta --- */
+.container {
+    background-color: #ffffff;
+    padding: 30px 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+    /* Centraliza o container */
+}
+
+/* --- Estilos Comuns de Inputs e Botões --- */
+label {
+    display: block;
+    text-align: left;
+    font-weight: 500;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    color: #444;
+}
+
+input[type="number"],
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: linear-gradient(90deg, #007BFF, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+.error-message {
+    color: #d93025;
+    font-weight: 500;
+    font-size: 14px;
+    margin-top: 15px;
+    min-height: 20px;
+}
+
+/* --- Estilos Específicos das Ferramentas --- */
+
+/* Calculadora de Média */
+#mediaResultado {
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+/* Tabuada */
+.resultado-scroll {
+    margin-top: 20px;
+    text-align: left;
+    font-size: 18px;
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.resultado-scroll p {
+    margin: 8px 0;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border-left: 4px solid #007BFF;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* Timer Pomodoro */
+.timer-display {
+    font-size: 80px;
+    font-weight: 700;
+    color: #004a99;
+    margin: 20px 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.pomodoro-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.pomodoro-controls button {
+    margin-top: 0;
+}
+
+/* Lista de Tarefas */

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Estudante</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="portal-header">
+        <h1>Meu Portal de Estudos</h1>
+    </header>
+
+<nav class="portal-nav">
+    <button class="nav-button active" data-tool="tool-media">Calculadora de Média</button>
+    <button class="nav-button" data-tool="tool-tabuada">Gerador de Tabuada</button>
+    <button class="nav-button" data-tool="tool-pomodoro">Timer Pomodoro</button>
+    <button class="nav-button" data-tool="tool-todo">Lista de Tarefas</button>
+</nav>
+
+    <main class="portal-main">
+
+        <div id="tool-media" class="tool-content active">
+            <div class="container">
+                <h2>Calculadora de Média</h2>
+                <p>Digite suas 4 notas para calcular a média.</p>
+
+                <label for="nota1">Nota B1:</label>
+                <input type="number" id="nota1" placeholder="0.0">
+
+                <label for="nota2">Nota B2:</label>
+                <input type="number" id="nota2" placeholder="0.0">
+
+                <label for="nota3">Nota B3:</label>
+                <input type="number" id="nota3" placeholder="0.0">
+
+                <label for="nota4">Nota B4:</label>
+                <input type="number" id="nota4" placeholder="0.0">
+
+                <button id="calcularMediaBtn">Calcular</button>
+                <div id="mediaResultado" class="resultado-final"></div>
+            </div>
+        </div>
+
+        <div id="tool-tabuada" class="tool-content">
+            <div class="container">
+                <h2>Gerador de Tabuada Completa</h2>
+
+                <label for="numeroInput">Qual tabuada?</label>
+                <input type="number" id="numeroInput" placeholder="Ex: 7" min="1">
+
+                <label for="limiteInput">Até qual número?</label>
+                <input type="number" id="limiteInput" placeholder="Ex: 20" min="1" value="10">
+
+                <button id="gerarBotao">Gerar Tabuada</button>
+
+                <p id="tabuadaErro" class="error-message"></p>
+                <div id="tabuadaResultado" class="resultado-scroll"></div>
+            </div>
+        </div>
+
+        <div id="tool-pomodoro" class="tool-content">
+            <div class="container">
+                <h2>Timer Pomodoro</h2>
+                <div id="pomodoro-timer" class="timer-display">25:00</div>
+                <div class="pomodoro-controls">
+                    <button id="pomoStartBtn">Iniciar</button>
+                    <button id="pomoPauseBtn">Pausar</button>
+                    <button id="pomoResetBtn">Resetar</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="tool-todo" class="tool-content">
+            <div class="container">
+                <h2>Lista de Tarefas</h2>
+                <div class="todo-input-group">
+                    <input type="text" id="todoInput" placeholder="
