@@ -2,7 +2,7 @@
 
 Este é um dashboard de ferramentas de estudo, desenvolvido como um projeto de front-end para praticar habilidades fundamentais de desenvolvimento web. O projeto é uma "Single Page Application" (SPA) simulada, onde todas as ferramentas são carregadas em uma única página e a navegação é controlada via JavaScript.
 
-**[Clique aqui para ver o site no ar!]**_ <<< (Adicione o link do GitHub Pages aqui quando publicar)_
+**(https://kevinsilvaa18.github.io/portal-estudante-2026/)**_ <<< (Adicione o link do GitHub Pages aqui quando publicar)_
 
 ## 🛠️ Ferramentas Incluídas
 
